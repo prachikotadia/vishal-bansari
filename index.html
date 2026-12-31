@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<title>વિશાલ અને બંસરીના શુભ વિવાહ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="તા. ૨૯-૦૧-૨૦૨૭, શુક્રવાર. આપને સહકુટુંબ પધારવા ભાવભર્યું આમંત્રણ.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prachikotadia.github.io/vishal-bansari/">
+<meta property="og:image" content="https://prachikotadia.github.io/vishal-bansari/photos/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="શુભ વિવાહ: ચિ. વિશાલ અને ચિ. બંસરી">
+<meta property="og:description" content="તા. ૨૯-૦૧-૨૦૨૭, શુક્રવાર. આપને સહકુટુંબ પધારવા ભાવભર્યું આમંત્રણ.">
+<meta name="theme-color" content="#0f3a32">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<button id="gate" type="button" aria-label="આમંત્રણ ખોલો">
+  <span class="gate-mandala" data-art="mandala"></span>
+  <span class="intro"><small>॥ શ્રી ગણેશાય નમઃ ॥</small><span class="type" data-shloka></span></span>
+  <span class="env">
+    <span class="env-back"></span>
+    <span class="env-letter"><img id="card" alt=""></span>
+    <span class="env-front"><span class="to">સ્નેહીશ્રી,<strong id="guest">આપ સહકુટુંબ</strong></span></span>
+    <span class="env-flap"></span>
+    <span class="seal"><span>V<em>&amp;</em>B</span></span>
+  </span>
+</button>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<div id="progress" aria-hidden="true"></div>
+<main id="main">
+  <header class="hero">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="sun" data-art="mandala"></div>
+    <div class="flock" data-art="birds" aria-hidden="true"></div>
+    <div class="lamps" aria-hidden="true"><span data-art="lamp"></span><span data-art="lamp"></span><span data-art="lamp"></span><span data-art="lamp"></span></div>
+    <div data-art="toran"></div>
+    <div class="portrait">
+      <div class="shot"><img id="couple" alt="વિશાલ અને બંસરી"></div>
+      <div class="over top"><p class="shloka">॥ શ્રી ગણેશાય નમઃ ॥</p><h1>શુભ વિવાહ</h1></div>
+      <div class="over foot">
+        <p class="pair"><span data-t="groom"></span><svg class="heart" viewBox="0 0 32 30" aria-label="અને"><path d="M16 29C2 19 0 12 2 7 5 0 13 0 16 7 19 0 27 0 30 7 32 12 30 19 16 29Z"/></svg><span data-t="bride"></span></p>
+        <div data-art="divider"></div>
+        <p class="date" data-t="weddingDateText"></p>
+      </div>
+    </div>
+    <div class="strip"></div>
+  </header>
+
+  <section class="union">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="reveal" id="union"><div data-art="hands"></div><p data-t="handsLine"></p></div>
+  </section>
+
+  <section class="count" aria-label="બાકી સમય">
+    <h2 id="count-title">જાન પ્રસ્થાનને હવે બાકી</h2>
+    <div id="clock"></div>
+    <nav id="glance" aria-label="ત્રણ દિવસનો કાર્યક્રમ"></nav>
+  </section>
+
+  <section class="invite">
+    <div class="wrap wide">
+      <div class="reveal"><div data-art="peacock"></div>
+        <p class="verse" id="blessing"></p>
+        <h2>વિવાહ સંસ્કાર ઉત્સવ</h2>
+        <div data-art="divider"></div></div>
+      <div class="couple reveal">
+        <div class="side"><p id="gf"></p><p class="strong" id="gp"></p><p>ના સુપુત્ર</p><p class="name" data-t="groom"></p></div>
+        <div class="knot"><span data-art="lotus"></span><p class="lagna">ના શુભ લગ્ન</p></div>
+        <div class="side"><p class="name" data-t="bride"></p><p id="bf"></p><p class="strong" id="bp"></p><p>ની સુપુત્રી સાથે</p></div>
+      </div>
+      <div class="reveal"><p id="idate"></p><p class="request" id="ireq"></p></div>
+    </div>
+  </section>
+
+  <section class="shlok-band">
+    <div class="sky" aria-hidden="true"></div>
+    <div class="type" id="band" data-shloka></div>
+    <p class="small">॥ શ્રી ઉમિયા માતાય નમઃ ॥</p>
+  </section>
+
+  <div id="days"></div>
+
+  <section class="gallery">
+    <div class="reveal"><h2>મધુર ક્ષણો</h2><div data-art="divider"></div></div>
+    <div id="photos" tabindex="0" role="group" aria-label="ફોટા"></div>
+    <div class="nav"><button type="button" id="prev" aria-label="પાછળનો ફોટો">‹</button><button type="button" id="pause" aria-label="સ્લાઇડશો રોકો"><i></i></button><button type="button" id="next" aria-label="આગળનો ફોટો">›</button></div>
+  </section>
+
+  <section class="bless">
+    <div class="wrap two">
+      <div class="reveal"><h2>દિવ્ય આશિષ</h2><div data-art="divider"></div><ul id="divine"></ul></div>
+      <div class="reveal"><h2>વડીલોના આશીર્વાદ</h2><div data-art="divider"></div><ul id="elders"></ul></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="sky" aria-hidden="true"></div>
+    <div class="wrap reveal">
+      <div data-art="lotus"></div>
+      <h2>નિમંત્રક</h2>
+      <div id="hosts"></div>
+      <p class="closing" data-t="closing"></p>
+      <p class="addr" data-t="homeAddress"></p>
+    </div>
+    <div class="stage"><div data-art="mandala" aria-hidden="true"></div><div id="varmala"><noscript><img src="varmala/still.webp" alt="વર અને કન્યા એકબીજાને વરમાળા પહેરાવે છે"></noscript></div></div>
+    <div class="strip"></div>
+  </footer>
+</main>
+
+<div id="petals" aria-hidden="true"></div>
+
+<script src="details.js"></script>
+<script src="art.js"></script>
+<script src="varmala.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
