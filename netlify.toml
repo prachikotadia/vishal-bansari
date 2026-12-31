@@ -1,0 +1,4 @@
+# Plain website: nothing to build, the files in this folder are the site.
+[build]
+  publish = "."
+  command = ""
